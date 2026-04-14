@@ -1,57 +1,96 @@
 *{box-sizing:border-box;margin:0;padding:0;}
 body{
-  background:#e0f2fe;
-  font-family:Garamond, Georgia, serif;
-  padding:20px;}
-.page{
-  display:flex;
-  gap:20px;
-  max-width:1200px;
-  margin:auto;}
-.izquierda{width:300px;}
-.derecha{
-  flex:1;
-  display:flex;
-  flex-direction:column;
-  gap:20px;}
-.seccion{
-  background:#ffffff;
-  border:2px solid #c7d2fe;
-  padding:20px;
-  border-radius:15px;}
-.L3{width:100%;margin-left:auto;}
-.fila{
-  display:flex;
-  gap:15px;
-  margin-bottom:20px;}
-.card{
-  flex:1;
+    background:#e0f2fe;
+    font-family:Garamond, Georgia, serif;
+    padding:20px;}
 
-  background:#f0f9ff;
-  border:1.5px solid #93c5fd;
-  border-radius:12px;
-  padding:15px;
-  text-align:center;margin-bottom:15px;}
+.page{
+    display:flex;
+    gap:20px;
+    max-width:1200px;
+    margin:auto;}
+.izquierda{width:300px;}
+
+.derecha{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:20px;}
+
+.seccion{
+    background:#ffffff;
+    border:2px solid #c7d2fe;
+    padding:20px;
+    border-radius:15px;}
+
+.L3{width:100%;margin-left:auto;}
+
+.fila{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;}
+
+.card{
+    flex:1;
+    background:#f0f9ff;
+    border:1.5px solid #93c5fd;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;margin-bottom:15px;}
   
 .horiz{
-  display:flex;
-  align-items:center;
-  gap:15px;
-  text-align:left;}
+    display:flex;
+    align-items:center;
+    gap:15px;
+    text-align:left;}
+
 .foto{
-  height:120px;
-  border-radius:10px;
-  overflow:hidden;
-  margin-bottom:10px;
-  background:#e8dcc4;}
+    height:120px;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:10px;
+    background:#e8dcc4;}
+
 .foto img{
-  width:100%;
-  height:100%;
-  object-fit:cover;}
+    width:100%;
+    height:100%;
+    object-fit:cover;}
+
 .horiz .foto{width:120px;margin-bottom:0;}
+
 h2{
-  border-bottom:2px solid #b7a694;
-  color:#4e3621;
-  margin-bottom:15px;}
+    border-bottom:2px solid #b7a694;
+    color:#4e3621;
+    margin-bottom:15px;}
+
 h3{color:#1e3a8a;margin-bottom:10px;}
+
 p{font-size:.8rem;color:#555;}
+
+@media (max-width: 768px){
+
+  .page{
+    flex-direction: column;
+  }
+
+  .izquierda{
+    width: 100%;
+  }
+
+  .derecha{
+    width: 100%;
+  }
+
+  .fila{
+    flex-direction: column;
+  }
+
+  .horiz{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .horiz .foto{
+    width: 100%;
+  }
+}
